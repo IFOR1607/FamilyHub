@@ -105,10 +105,10 @@ export default function LiveMap() {
       className="w-full h-full z-0"
     >
       {/* Style Peta Modern & Clean (CartoDB Positron - Mirip Google Maps Clean) */}
-      <TileLayer
-        url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
-        attribution='&copy; <a href="https://carto.com/">CARTO</a>'
-      />
+<TileLayer
+  url={`https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=${process.env.NEXT_PUBLIC_CARTO_API_KEY}`}
+  attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, &copy; <a href="https://carto.com/attributions">CARTO</a>'
+/>
 
       <MapController selectedMember={selectedMember} />
 
